@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOTE</title>
+</head>
+<body>
+    <section>
+        <img src="https://www.youtube.com/img/desktop/yt_1200.png" alt="YouTube Logo" style="width: 100px; height: auto;">
+        <a href="https://www.youtube.com/" target="_blank">Watch our video</a>
+    </section>
+    <!--list-->
+    <!--unordered list-->
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+    <!--ordered list-->
+    <ol>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+    <!--description list--> 
+    <dl>
+        <dt>Term 1</dt>
+        <dd>Description for term 1</dd>
+        <dt>Term 2</dt>
+        <dd>Description for term 2</dd>
+    </dl>
+    <!--table-->
+    <table>
+        <thead>
+            <tr>
+                <th>NAME</th>
+                <th>MATRIC NUMBER</th>
+                <th>EMAIL</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>VINCENT</td>
+                <td>20/2814</td>
+                <td>vking@gmail.com</td>
+            </tr>
+            <tr>
+                <td>CHIDERA     </td>
+                <td>20/2030</td>
+                <td>elo@mail.com</td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    <br>
+    <br>
+    <!-- Forms-->
+    <form action="process.php" method="post">
+        <div>
+            <label>First Name</label>
+            <input type="text" name="firstname">
+        </div> <br>
+        <div>
+            <label>Last Name</label>
+            <input type="text" name="Lastname">
+        </div>
+        <br>
+        <div>
+            <label>EMAIL</label>
+            <input type="email" name="email" placeholder="example@gmail.com">
+        </div><br>
+        <div>
+            <label>First Name</label>
+            <select name="Gender" id="gender">
+                <option value="male">MAle</option>
+                <option value="female">female</option>
+                <option value="other">other</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label>Message</label>
+            <textarea name="message" rows="4" cols="50"></textarea>
+        </div>
+        <br>
+        <div>  
+            <label for="subscribe">Subscribe to newsletter</label>
+            <input type="checkbox" name="subscribe" id="subscribe">             
+        </div>
+        <br>
+        <div>
+            <label for="age">Age</label>
+            <input type="number" name="age" id="age" min="1" max="100" value="18">
+        </div><br>
+
+        <div>
+            <label for="date">Date</label>
+            <input type="date" name="date" id="date">
+        </div> <br>
+        <div>
+            <input type="submit" name="submit" value="submit">
+        </div>
+        
+        
+        
+    </form>
+    <!--buttons-->
+    <button type="button" onclick="alert('Button clicked!')">Click Me</button>
+    <!--image-->
+    <img src="images/juice.jpg" alt="juice wrld">
+<div style="margin-top: 500px;">
+        </div>
+</body>
+</html>

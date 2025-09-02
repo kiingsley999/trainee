@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Bliss</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #f8e1f4 0%, #e1f8f6 100%);
+            color: #333;
+        }
+        header {
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            padding: 1.5rem 0;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #b76e79;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+        nav {
+            margin-top: 1rem;
+        }
+        nav a {
+            text-decoration: none;
+            color: #b76e79;
+            margin: 0 1rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #333;
+        }
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 3rem 1rem;
+            background: url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;
+            border-radius: 0 0 40px 40px;
+            box-shadow: 0 4px 24px rgba(183, 110, 121, 0.08);
+        }
+        .hero h2 {
+            background: rgba(255,255,255,0.85);
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            font-size: 2rem;
+            color: #b76e79;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            background: rgba(255,255,255,0.75);
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            max-width: 500px;
+            text-align: center;
+        }
+        .cta-btn {
+            margin-top: 2rem;
+            padding: 0.75rem 2rem;
+            background: #b76e79;
+            color: #fff;
+            border: none;
+            border-radius: 24px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(183, 110, 121, 0.15);
+            transition: background 0.2s;
+        }
+        .cta-btn:hover {
+            background: #a05a65;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        .feature-card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(183, 110, 121, 0.07);
+            padding: 2rem 1.5rem;
+            width: 260px;
+            text-align: center;
+        }
+        .feature-card img {
+            width: 60px;
+            margin-bottom: 1rem;
+        }
+        .feature-card h3 {
+            color: #b76e79;
+            margin-bottom: 0.5rem;
+        }
+        .feature-card p {
+            font-size: 1rem;
+            color: #555;
+        }
+        footer {
+            background: #b76e79;
+            color: #fff;
+            text-align: center;
+            padding: 1rem 0;
+            border-radius: 40px 40px 0 0;
+            margin-top: 3rem;
+        }
+        @media (max-width: 700px) {
+            .features {
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero {
+                padding: 2rem 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Boutique Bliss</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Discover Your Unique Style</h2>
+        <p>Welcome to Boutique Bliss, where fashion meets elegance. Explore our curated collection of chic apparel and accessories designed to make you stand out.</p>
+        <button class="cta-btn">Shop Now</button>
+    </section>
+    <section class="features">
+        <div class="feature-card">
+            <img src="https://img.icons8.com/color/96/000000/dress-front-view.png" alt="Fashion Icon">
+            <h3>Exclusive Designs</h3>
+            <p>Handpicked styles you won't find anywhere else, crafted for the modern trendsetter.</p>
+        </div>
+        <div class="feature-card">
+            <img src="https://img.icons8.com/color/96/000000/shopping-bag.png" alt="Shopping Icon">
+            <h3>Personalized Service</h3>
+            <p>Enjoy a boutique experience with expert advice and tailored recommendations.</p>
+        </div>
+        <div class="feature-card">
+            <img src="https://img.icons8.com/color/96/000000/gift.png" alt="Gift Icon">
+            <h3>Gift Wrapping</h3>
+            <p>Make every purchase special with our complimentary gift wrapping service.</p>
+        </div>
+    </section>
+    <footer>
+        &copy; 2025 Boutique Bliss. All rights reserved.
+    </footer>
+</body>
+</html>
